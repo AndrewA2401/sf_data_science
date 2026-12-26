@@ -199,6 +199,42 @@ MegaDetector используется для определения наличи
 
 MegaDetector решает задачу обнаружения объектов, поэтому его результат нельзя напрямую сравнивать с результатами классификации видов животных.
 
+### Примеры работы MegaDetector
+
+Результаты обнаружения объектов на демонстрационных изображениях в различных условиях.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/results/megadetector_bear.png" width="350">
+      <br><b>Обнаружение крупного животного</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="images/results/megadetector_deers.png" width="350">
+      <br><b>Обнаружение нескольких животных</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="images/results/megadetector_bird.png" width="350">
+      <br><b>Обнаружение замаскированного животного</b>
+    </td>
+    <td align="center">
+      <img src="images/results/megadetector_person.png" width="180">
+      <br><b>Обнаружение человека</b>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="images/results/megadetector_wolf.png" width="230">
+      <br><b>Обнаружение при низкой освещенности</b>
+    </td>
+  </tr>
+</table>
+
+Ограничивающие рамки (Bounding Boxes) показывают расположение обнаруженных объектов. Цвет рамки соответствует категории объекта, а числовое значение отражает уверенность модели в предсказании.
+
+
 ### Анализ результатов
 
 При использовании двухэтапного ML-пайплайна общая доля правильных предсказаний не изменилась, однако изменился характер отдельных ошибок:
