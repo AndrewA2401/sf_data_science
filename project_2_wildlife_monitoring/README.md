@@ -1,5 +1,15 @@
+# Wildlife Monitoring ML Research
+
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-2563EB?style=flat)
+![Pretrained Models](https://img.shields.io/badge/Models-Pretrained-7952B3?style=flat)
+![Wildlife Monitoring](https://img.shields.io/badge/Wildlife-Monitoring-2E7D32?style=flat)
+
 Исследование применения предобученных моделей компьютерного зрения для автоматизированного мониторинга дикой природы.
 
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndrewA2401/sf_data_science/blob/main/project_2_wildlife_monitoring/Wildlife_Monitoring_ML_Research.ipynb)
 ## 1. Описание проекта
 
 Фотоловушки позволяют получать большое количество изображений животных в естественной среде обитания. Ручная обработка таких изображений требует значительных временных ресурсов.
@@ -122,8 +132,6 @@ project_2_wildlife_monitoring/
 ```
 
 ## 10. Инструкция по запуску
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AndrewA2401/sf_data_science/blob/main/project_2_wildlife_monitoring/Wildlife_Monitoring_ML_Research.ipynb)
 
 1. Открыть ноутбук в Google Colab.
 2. Выбрать среду выполнения с графическим процессором GPU.
